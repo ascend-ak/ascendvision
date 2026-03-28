@@ -175,8 +175,12 @@
     /* ── TESTIMONIALS ── */
     #testimonials { padding: 90px 5%; background: var(--navy); position: relative; overflow: hidden; }
     #testimonials::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, transparent, transparent 60px, rgba(201,151,58,.02) 60px, rgba(201,151,58,.02) 120px); }
+    #testimonials .section-label,
+    #testimonials .section-title,
+    .testi-grid,
+    .testi-cta { max-width: 1200px; margin-left: auto; margin-right: auto; }
     #testimonials .section-title { color: var(--white); }
-    .testi-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
     .testi-card { background: var(--white); border-radius: 6px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,.2); transition: transform .25s; }
     .testi-card:hover { transform: translateY(-4px); }
     .stars { color: var(--gold); font-size: 1rem; margin-bottom: 16px; letter-spacing: 2px; }
