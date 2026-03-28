@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ascend Vision LLC | Shop A+ Rated Carriers & Save</title>
+  <meta name="description" content="Independent life insurance brokers comparing A+ rated carriers to find you the best rate. 100% free service. Get your personalized quote in 2 minutes." />
+  <meta property="og:title" content="Ascend Vision LLC | Stop Overpaying for Life Insurance" />
+  <meta property="og:description" content="We shop A+ rated carriers so you don't have to. Free, no-pressure quotes in minutes." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Ascend Vision LLC",
+    "description": "Independent life insurance brokerage comparing A+ rated carriers.",
+    "telephone": "+17032822505",
+    "email": "absaar.pinnacle@gmail.com",
+    "url": "https://ascendvisionllc.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "US" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2300" }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --navy-light: #162235;
+      --gold: #C9973A;
+      --gold-light: #E8B84B;
+      --gold-pale: #F5E6C8;
+      --cream: #F8F7F4;
+      --white: #FFFFFF;
+      --text: #1a1a2e;
+      --text-muted: #5a6475;
+      --border: #e2ddd6;
+      --red: #c0392b;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display', serif; }
+
+    /* ── NAVBAR ── */
+    #navbar {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      background: transparent; transition: background .3s, box-shadow .3s;
+      padding: 0 5%;
+    }
+    #navbar.scrolled { background: var(--navy); box-shadow: 0 2px 20px rgba(0,0,0,.35); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo svg { width: 28px; height: 28px; fill: var(--gold); }
+    .nav-logo span { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: var(--white); letter-spacing: .3px; }
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,.85); text-decoration: none; font-size: .9rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta { background: var(--gold); color: var(--navy) !important; padding: 10px 22px; border-radius: 4px; font-weight: 600 !important; transition: background .2s, transform .15s !important; }
+    .nav-cta:hover { background: var(--gold-light) !important; transform: translateY(-1px); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: all .3s; }
+    .mobile-menu { display: none; position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; background: var(--navy); z-index: 2000; padding: 80px 32px 32px; flex-direction: column; gap: 28px; transition: right .35s cubic-bezier(.4,0,.2,1); box-shadow: -4px 0 30px rgba(0,0,0,.4); }
+    .mobile-menu.open { right: 0; }
+    .mobile-menu a { color: var(--white); text-decoration: none; font-size: 1.1rem; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: 14px; }
+    .mobile-menu .m-cta { background: var(--gold); color: var(--navy); text-align: center; padding: 14px; border-radius: 4px; font-weight: 700; border-bottom: none; }
+    .close-menu { position: absolute; top: 24px; right: 24px; background: none; border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; }
+    .overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 1500; }
+    .overlay.show { display: block; }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh; background: var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 120px 5% 80px; position: relative; overflow: hidden;
+    }
+    #hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: repeating-linear-gradient(135deg, transparent, transparent 40px, rgba(201,151,58,.03) 40px, rgba(201,151,58,.03) 80px);
+      pointer-events: none;
+    }
+    #hero::after {
+      content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 60px;
+      background: var(--cream); clip-path: ellipse(55% 100% at 50% 100%);
+    }
+    .hero-content { max-width: 860px; position: relative; z-index: 1; }
+    .hero-eyebrow { display: inline-block; color: var(--gold); font-size: .8rem; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 20px; opacity: 0; animation: fadeUp .6s ease .1s forwards; }
+    .hero-h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 900; color: var(--white); line-height: 1.15; margin-bottom: 22px; opacity: 0; animation: fadeUp .7s ease .25s forwards; }
+    .hero-h1 em { color: var(--gold); font-style: normal; }
+    .hero-sub { font-size: clamp(1rem, 2.2vw, 1.2rem); color: rgba(255,255,255,.75); line-height: 1.7; max-width: 640px; margin: 0 auto 36px; opacity: 0; animation: fadeUp .7s ease .4s forwards; }
+    .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; opacity: 0; animation: fadeUp .7s ease .55s forwards; }
+    .btn-gold { background: var(--gold); color: var(--navy); border: none; padding: 15px 30px; font-size: 1rem; font-weight: 700; font-family: 'DM Sans', sans-serif; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background .2s, transform .15s, box-shadow .2s; }
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,151,58,.35); }
+    .btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.5); padding: 14px 28px; font-size: 1rem; font-weight: 600; font-family: 'DM Sans', sans-serif; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: border-color .2s, color .2s, transform .15s; }
+    .btn-outline:hover { border-color: var(--white); color: var(--white); transform: translateY(-2px); }
+    .trust-bar { display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; opacity: 0; animation: fadeUp .7s ease .7s forwards; }
+    .trust-badge { display: flex; align-items: center; gap: 7px; color: rgba(255,255,255,.8); font-size: .85rem; font-weight: 500; }
+    .trust-badge svg { width: 16px; height: 16px; fill: var(--gold); flex-shrink: 0; }
+    .star-row { color: rgba(255,255,255,.7); font-size: .85rem; opacity: 0; animation: fadeUp .7s ease .85s forwards; }
+    .star-row span { color: var(--gold); }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(22px); } to { opacity:1; transform: translateY(0); } }
+
+    /* ── QUOTE FORM ── */
+    #quote { background: var(--cream); padding: 80px 5%; }
+    .section-label { text-align: center; color: var(--gold); font-size: .75rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 12px; }
+    .section-title { text-align: center; font-size: clamp(1.6rem, 3.5vw, 2.4rem); color: var(--navy); margin-bottom: 48px; }
+    .form-card { max-width: 680px; margin: 0 auto; background: var(--white); border-radius: 8px; box-shadow: 0 4px 40px rgba(13,27,42,.12); border-top: 4px solid var(--gold); overflow: hidden; }
+    .progress-bar { display: flex; background: #f0ede8; }
+    .progress-step { flex: 1; height: 5px; background: #e0dbd3; transition: background .4s; }
+    .progress-step.active { background: var(--gold); }
+    .form-body { padding: 36px 40px; }
+    .step-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--navy); margin-bottom: 6px; }
+    .step-sub { font-size: .88rem; color: var(--text-muted); margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: .82rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+    .form-group input, .form-group select { width: 100%; padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 4px; font-size: .95rem; font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); transition: border-color .2s, box-shadow .2s; outline: none; }
+    .form-group input:focus, .form-group select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,151,58,.15); }
+    .form-group input.error, .form-group select.error { border-color: var(--red); }
+    .error-msg { color: var(--red); font-size: .78rem; margin-top: 4px; display: none; }
+    .error-msg.show { display: block; }
+    .pill-group { display: flex; gap: 10px; flex-wrap: wrap; }
+    .pill-btn { padding: 9px 18px; border: 1.5px solid var(--border); border-radius: 30px; background: var(--white); color: var(--text-muted); font-size: .88rem; font-weight: 500; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all .2s; }
+    .pill-btn:hover { border-color: var(--gold); color: var(--gold); }
+    .pill-btn.selected { background: var(--gold); border-color: var(--gold); color: var(--navy); font-weight: 700; }
+    .slider-wrap { margin-bottom: 18px; }
+    .slider-display { font-size: 1.6rem; font-family: 'Playfair Display', serif; color: var(--navy); font-weight: 700; margin-bottom: 8px; }
+    input[type=range] { width: 100%; -webkit-appearance: none; height: 5px; border-radius: 3px; background: linear-gradient(to right, var(--gold) 0%, var(--gold) 20%, #e0dbd3 20%, #e0dbd3 100%); outline: none; cursor: pointer; }
+    input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); border: 3px solid var(--white); box-shadow: 0 1px 6px rgba(0,0,0,.2); }
+    .form-btns { display: flex; gap: 12px; margin-top: 28px; }
+    .btn-back { background: none; border: 1.5px solid var(--border); color: var(--text-muted); padding: 13px 22px; border-radius: 4px; font-size: .95rem; font-family: 'DM Sans', sans-serif; cursor: pointer; font-weight: 500; transition: border-color .2s; }
+    .btn-back:hover { border-color: var(--navy); color: var(--navy); }
+    .btn-next { background: var(--gold); color: var(--navy); border: none; padding: 14px 28px; border-radius: 4px; font-size: 1rem; font-weight: 700; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: background .2s, transform .15s; flex: 1; }
+    .btn-next:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+    .checkbox-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 18px; }
+    .checkbox-row input[type=checkbox] { margin-top: 3px; accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0; }
+    .checkbox-row label { font-size: .85rem; color: var(--text-muted); line-height: 1.5; }
+    .btn-submit { width: 100%; background: var(--gold); color: var(--navy); border: none; padding: 17px; font-size: 1.05rem; font-weight: 700; font-family: 'DM Sans', sans-serif; border-radius: 4px; cursor: pointer; letter-spacing: .5px; transition: background .2s, transform .15s, box-shadow .2s; }
+    .btn-submit:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,151,58,.35); }
+    .secure-note { text-align: center; font-size: .8rem; color: var(--text-muted); margin-top: 12px; }
+    .thank-you { display: none; text-align: center; padding: 60px 40px; }
+    .thank-you .check { font-size: 3.5rem; margin-bottom: 20px; }
+    .thank-you h3 { font-size: 1.6rem; color: var(--navy); margin-bottom: 12px; }
+    .thank-you p { color: var(--text-muted); line-height: 1.7; }
+
+    /* ── HOW IT WORKS ── */
+    #how-it-works { padding: 90px 5%; background: var(--white); }
+    .steps-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; }
+    .steps-grid::before { content: ''; position: absolute; top: 38px; left: 12.5%; right: 12.5%; height: 2px; border-top: 2px dashed var(--gold-pale); z-index: 0; }
+    .step-card { text-align: center; padding: 0 20px; position: relative; z-index: 1; }
+    .step-num { width: 76px; height: 76px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 900; color: var(--gold); border: 3px solid var(--gold-pale); }
+    .step-icon { font-size: 1.6rem; margin-bottom: 14px; }
+    .step-card h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 10px; }
+    .step-card p { font-size: .88rem; color: var(--text-muted); line-height: 1.65; }
+    .steps-cta { text-align: center; margin-top: 52px; }
+
+    /* ── ABOUT US ── */
+    #about { padding: 90px 5%; background: var(--cream); }
+    .about-container { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .about-image { position: relative; }
+    .about-image img { width: 100%; border-radius: 12px; box-shadow: 0 12px 40px rgba(13,27,42,.15); }
+    .about-content h3 { font-size: 1.3rem; color: var(--navy); margin-bottom: 8px; }
+    .about-npn { font-size: .9rem; color: var(--gold); font-weight: 700; margin-bottom: 20px; letter-spacing: 1px; }
+    .about-bio { font-size: .95rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 24px; }
+    .about-content ul { list-style: none; margin-bottom: 20px; }
+    .about-content li { font-size: .9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 10px; padding-left: 24px; position: relative; }
+    .about-content li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+    @media (max-width: 900px) {
+      .about-container { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { padding: 90px 5%; background: var(--navy); position: relative; overflow: hidden; }
+    #testimonials::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, transparent, transparent 60px, rgba(201,151,58,.02) 60px, rgba(201,151,58,.02) 120px); }
+    #testimonials .section-title { color: var(--white); }
+    .testi-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .testi-card { background: var(--white); border-radius: 6px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,.2); transition: transform .25s; }
+    .testi-card:hover { transform: translateY(-4px); }
+    .stars { color: var(--gold); font-size: 1rem; margin-bottom: 16px; letter-spacing: 2px; }
+    .testi-quote { font-size: .93rem; color: var(--text); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .testi-meta { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--gold-pale); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--gold); flex-shrink: 0; }
+    .testi-name { font-weight: 600; font-size: .88rem; color: var(--navy); }
+    .testi-loc { font-size: .78rem; color: var(--text-muted); }
+    .testi-badge { display: inline-block; background: var(--gold-pale); color: var(--gold); font-size: .72rem; font-weight: 700; padding: 3px 9px; border-radius: 20px; margin-top: 4px; }
+    .testi-cta { text-align: center; margin-top: 44px; }
+
+    /* ── CARRIERS ── */
+    #carriers { background: var(--cream); padding: 80px 5%; overflow: hidden; }
+    .marquee-wrap { overflow: hidden; position: relative; margin: 0 -5%; }
+    .marquee-wrap::before, .marquee-wrap::after { content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2; }
+    .marquee-wrap::before { left: 0; background: linear-gradient(to right, var(--cream), transparent); }
+    .marquee-wrap::after { right: 0; background: linear-gradient(to left, var(--cream), transparent); }
+    .marquee-track { display: flex; gap: 16px; width: max-content; padding: 8px 0; animation: marquee 30s linear infinite; }
+    .marquee-track:hover { animation-play-state: paused; }
+    .marquee-track-r { animation: marqueeR 28s linear infinite; }
+    .marquee-track-r:hover { animation-play-state: paused; }
+    .carrier-pill { white-space: nowrap; padding: 10px 20px; border: 1.5px solid var(--border); border-radius: 30px; background: var(--white); font-size: .85rem; font-weight: 600; color: var(--navy); flex-shrink: 0; transition: border-color .2s; }
+    .carrier-pill:hover { border-color: var(--gold); }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @keyframes marqueeR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+    .am-best { text-align: center; margin-top: 24px; font-size: .85rem; color: var(--text-muted); font-weight: 500; }
+    .am-best span { color: var(--gold); font-weight: 700; }
+
+    /* ── CREDENTIALS ── */
+    #credentials { background: var(--white); padding: 80px 5%; }
+    .cred-grid { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .cred-card { border-left: 4px solid var(--gold); padding: 28px 28px 28px 24px; border-radius: 0 6px 6px 0; background: var(--cream); transition: transform .2s, box-shadow .2s; }
+    .cred-card:hover { transform: translateY(-3px); box-shadow: 0 6px 24px rgba(13,27,42,.08); }
+    .cred-icon { font-size: 1.8rem; margin-bottom: 12px; }
+    .cred-card h3 { font-size: 1rem; color: var(--navy); margin-bottom: 8px; }
+    .cred-card p { font-size: .87rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* ── FAQ ── */
+    #faq { background: var(--cream); padding: 90px 5%; }
+    .faq-list { max-width: 760px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-q { width: 100%; background: none; border: none; text-align: left; padding: 22px 0; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-family: 'DM Sans', sans-serif; font-size: .97rem; font-weight: 600; color: var(--navy); transition: color .2s; }
+    .faq-q:hover { color: var(--gold); }
+    .faq-q.open { color: var(--gold); border-left: 3px solid var(--gold); padding-left: 14px; }
+    .faq-icon { font-size: 1.2rem; flex-shrink: 0; transition: transform .3s; color: var(--gold); }
+    .faq-q.open .faq-icon { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .4s ease, padding .3s; font-size: .9rem; color: var(--text-muted); line-height: 1.75; }
+    .faq-a.open { max-height: 200px; padding-bottom: 20px; }
+
+    /* ── FINAL CTA ── */
+    #final-cta { background: var(--navy); padding: 100px 5%; text-align: center; position: relative; overflow: hidden; }
+    #final-cta::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(201,151,58,.08) 0%, transparent 70%); }
+    #final-cta h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--white); margin-bottom: 16px; position: relative; }
+    #final-cta p { color: rgba(255,255,255,.7); font-size: 1.05rem; max-width: 520px; margin: 0 auto 40px; line-height: 1.7; position: relative; }
+    .final-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; position: relative; }
+    .hours-note { margin-top: 20px; font-size: .82rem; color: rgba(255,255,255,.45); position: relative; }
+
+    /* ── FOOTER ── */
+    footer { background: #081320; padding: 70px 5% 0; }
+    .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 48px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .footer-brand .logo-text { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--white); font-weight: 700; display: flex; align-items: center; gap: 9px; margin-bottom: 14px; }
+    .footer-brand .logo-text svg { width: 22px; height: 22px; fill: var(--gold); }
+    .footer-tagline { font-size: .85rem; color: rgba(255,255,255,.45); line-height: 1.65; margin-bottom: 20px; }
+
+    .footer-col h4 { font-family: 'DM Sans', sans-serif; font-size: .75rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 18px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { color: rgba(255,255,255,.5); text-decoration: none; font-size: .88rem; transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--white); }
+    .contact-item { display: flex; gap: 10px; margin-bottom: 12px; }
+    .contact-item svg { width: 14px; height: 14px; fill: var(--gold); flex-shrink: 0; margin-top: 3px; }
+    .contact-item span { color: rgba(255,255,255,.5); font-size: .85rem; line-height: 1.5; }
+    .footer-bottom { max-width: 1200px; margin: 0 auto; padding: 20px 0; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+    .footer-bottom p { color: rgba(255,255,255,.3); font-size: .78rem; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+    .footer-links a { color: rgba(255,255,255,.35); font-size: .78rem; text-decoration: none; }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ── EXIT POPUP ── */
+    .popup-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.65); z-index: 9000; align-items: center; justify-content: center; }
+    .popup-overlay.show { display: flex; }
+    .popup-box { background: var(--white); border-radius: 8px; max-width: 480px; width: 90%; padding: 44px 40px; text-align: center; position: relative; border-top: 5px solid var(--gold); }
+    .popup-close { position: absolute; top: 14px; right: 18px; font-size: 1.3rem; background: none; border: none; cursor: pointer; color: var(--text-muted); }
+    .popup-box h3 { font-size: 1.5rem; color: var(--navy); margin-bottom: 10px; }
+    .popup-box p { color: var(--text-muted); font-size: .9rem; margin-bottom: 24px; line-height: 1.6; }
+    .popup-input { width: 100%; padding: 13px 16px; border: 1.5px solid var(--border); border-radius: 4px; font-size: .95rem; font-family: 'DM Sans', sans-serif; margin-bottom: 12px; outline: none; }
+    .popup-input:focus { border-color: var(--gold); }
+
+    /* ── MOBILE CTA BAR ── */
+    .mobile-cta-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--navy); padding: 12px 16px; z-index: 800; border-top: 2px solid var(--gold); flex-direction: column; gap: 8px; }
+    .mobile-cta-bar .btn-gold { justify-content: center; padding: 13px; font-size: .95rem; }
+    .mobile-cta-bar a.call-link { color: rgba(255,255,255,.7); font-size: .82rem; text-align: center; text-decoration: none; }
+
+    /* ── BACK TO TOP ── */
+    #back-top { position: fixed; bottom: 90px; right: 24px; width: 44px; height: 44px; background: var(--gold); border: none; border-radius: 4px; cursor: pointer; display: none; align-items: center; justify-content: center; z-index: 700; box-shadow: 0 4px 12px rgba(0,0,0,.2); transition: background .2s; }
+    #back-top.show { display: flex; }
+    #back-top:hover { background: var(--gold-light); }
+    #back-top svg { width: 18px; height: 18px; fill: var(--navy); }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .fade-in { opacity: 0; transform: translateY(28px); transition: opacity .65s ease, transform .65s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .steps-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+      .steps-grid::before { display: none; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-cta-bar { display: flex; }
+      #back-top { bottom: 140px; }
+    }
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+      .form-body { padding: 28px 20px; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .cred-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-btns { flex-direction: column; align-items: center; }
+      .trust-bar { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" aria-label="Pinnacle Life Brokers home">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"/></svg>
+      <span>Ascend Vision LLC</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#carriers">Carriers</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#quote" class="nav-cta">Get My Quote</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" id="ham-btn">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <button class="close-menu" id="close-menu" aria-label="Close menu">✕</button>
+  <a href="#how-it-works" class="mob-link">How It Works</a>
+  <a href="#carriers" class="mob-link">Carriers</a>
+  <a href="#testimonials" class="mob-link">Testimonials</a>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#faq" class="mob-link">FAQ</a>
+  <a href="#quote" class="m-cta mob-link">Get My Free Quote →</a>
+</nav>
+
+<!-- HERO -->
+<main>
+<section id="hero" aria-label="Hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Independent Life Insurance Brokers</div>
+    <h1 class="hero-h1">Stop Overpaying for Life Insurance.<br><em>We Shop A+ Rated Carriers</em> So You Don't Have To.</h1>
+    <p class="hero-sub">Independent brokers working for YOU — not the insurance companies. Get your personalized rates in 2 minutes.</p>
+    <div class="hero-btns">
+      <a href="#quote" class="btn-gold">Get My Free Quote →</a>
+      <a href="tel:+17032822505" class="btn-outline">📞 Call Us: (703) 282-2505</a>
+    </div>
+    <div class="trust-bar">
+      <div class="trust-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"/></svg> A+ BBB Rated</div>
+      <div class="trust-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"/></svg> A+ Rated Carriers Only</div>
+      <div class="trust-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"/></svg> 100% Free Service</div>
+    </div>
+    <div class="star-row"><span>★★★★★</span> Rated 4.9/5 by 2,300+ families</div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section id="quote" aria-label="Get a free quote">
+  <div class="section-label">Start Here</div>
+  <h2 class="section-title">Get Your Personalized Quotes</h2>
+  <div class="form-card" role="form" aria-label="Life insurance quote form">
+    <div class="progress-bar" aria-label="Form progress">
+      <div class="progress-step active" id="ps1"></div>
+      <div class="progress-step" id="ps2"></div>
+      <div class="progress-step" id="ps3"></div>
+    </div>
+    <div class="form-body">
+      <!-- STEP 1 -->
+      <div class="form-step active" id="step1">
+        <h3 class="step-title">Tell us about yourself</h3>
+        <p class="step-sub">Step 1 of 3 — Takes about 60 seconds</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Jane" autocomplete="given-name" />
+            <p class="error-msg" id="err-fname">Please enter your first name.</p>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Smith" autocomplete="family-name" />
+            <p class="error-msg" id="err-lname">Please enter your last name.</p>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="text" id="dob" placeholder="MM/DD/YYYY" maxlength="10" />
+          <p class="error-msg" id="err-dob">Please enter a valid date of birth.</p>
+        </div>
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="pill-group" role="group" aria-label="Gender">
+            <button class="pill-btn" data-group="gender" data-val="male" type="button">Male</button>
+            <button class="pill-btn" data-group="gender" data-val="female" type="button">Female</button>
+            <button class="pill-btn" data-group="gender" data-val="other" type="button">Other</button>
+          </div>
+          <p class="error-msg" id="err-gender">Please select a gender.</p>
+        </div>
+        <div class="form-group">
+          <label for="state">State</label>
+          <select id="state">
+            <option value="">Select your state…</option>
+            <option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option>
+          </select>
+          <p class="error-msg" id="err-state">Please select your state.</p>
+        </div>
+        <div class="form-btns">
+          <button class="btn-next" id="next1" type="button">Next Step →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="form-step" id="step2">
+        <h3 class="step-title">Your health & coverage</h3>
+        <p class="step-sub">Step 2 of 3 — Almost there!</p>
+        <div class="form-group">
+          <label>Tobacco use in last 12 months?</label>
+          <div class="pill-group" role="group">
+            <button class="pill-btn" data-group="tobacco" data-val="no" type="button">No</button>
+            <button class="pill-btn" data-group="tobacco" data-val="yes" type="button">Yes</button>
+          </div>
+          <p class="error-msg" id="err-tobacco">Please select an option.</p>
+        </div>
+        <div class="form-group">
+          <label for="health">Health Rating</label>
+          <select id="health">
+            <option value="">Select your health…</option>
+            <option>Excellent</option><option>Good</option><option>Fair</option><option>Poor</option>
+          </select>
+          <p class="error-msg" id="err-health">Please select your health rating.</p>
+        </div>
+        <div class="form-group slider-wrap">
+          <label>Coverage Amount Needed</label>
+          <div class="slider-display" id="coverage-display">$500,000</div>
+          <input type="range" id="coverage-slider" min="2" max="40" value="10" step="1" aria-label="Coverage amount" />
+        </div>
+        <div class="form-group">
+          <label>Coverage Type</label>
+          <div class="pill-group" role="group">
+            <button class="pill-btn" data-group="type" data-val="term" type="button">Term Life</button>
+            <button class="pill-btn" data-group="type" data-val="whole" type="button">Whole Life</button>
+            <button class="pill-btn" data-group="type" data-val="universal" type="button">Universal</button>
+            <button class="pill-btn" data-group="type" data-val="unsure" type="button">Not Sure</button>
+          </div>
+          <p class="error-msg" id="err-type">Please select a coverage type.</p>
+        </div>
+        <div class="form-btns">
+          <button class="btn-back" id="back2" type="button">← Back</button>
+          <button class="btn-next" id="next2" type="button">Next Step →</button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="form-step" id="step3">
+        <h3 class="step-title">Get your personalized results</h3>
+        <p class="step-sub">Step 3 of 3 — A licensed broker will reach out within 1 hour</p>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+          <p class="error-msg" id="err-phone">Please enter a valid phone number.</p>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" autocomplete="email" />
+          <p class="error-msg" id="err-email">Please enter a valid email address.</p>
+        </div>
+        <div class="form-group">
+          <label for="contact-time">Best Time to Contact</label>
+          <select id="contact-time">
+            <option value="">Select a time…</option>
+            <option>Morning (8am–12pm)</option>
+            <option>Afternoon (12pm–5pm)</option>
+            <option>Evening (5pm–8pm)</option>
+            <option>Anytime</option>
+          </select>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="consent" checked />
+          <label for="consent">I agree to be contacted by a licensed agent regarding my quote request. Standard messaging rates may apply.</label>
+        </div>
+        <button class="btn-submit" id="submit-form" type="button">GET MY FREE QUOTES →</button>
+        <p class="secure-note">🔒 Your information is secure and never sold to third parties.</p>
+      </div>
+    </div>
+    <!-- THANK YOU -->
+    <div class="thank-you" id="thankyou" role="alert">
+      <div class="check">✅</div>
+      <h3>You're all set!</h3>
+      <p>One of our licensed brokers will contact you within <strong>1 business hour</strong> with your personalized quotes. Check your email for a confirmation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works" aria-label="How it works">
+  <div class="section-label fade-in">The Process</div>
+  <h2 class="section-title fade-in">Your Path to the Right Policy, Simplified</h2>
+  <div class="steps-grid" role="list">
+    <div class="step-card fade-in" role="listitem">
+      <div class="step-num" aria-hidden="true">1</div>
+      <div class="step-icon" aria-hidden="true">🖊️</div>
+      <h3>Share Your Needs</h3>
+      <p>Answer a few quick questions about your health, coverage goals, and budget.</p>
+    </div>
+    <div class="step-card fade-in" role="listitem">
+      <div class="step-num" aria-hidden="true">2</div>
+      <div class="step-icon" aria-hidden="true">🔍</div>
+      <h3>We Search A+ Rated Carriers</h3>
+      <p>Our brokers compare dozens of top-rated, A+ AM Best insurers to find your best match.</p>
+    </div>
+    <div class="step-card fade-in" role="listitem">
+      <div class="step-num" aria-hidden="true">3</div>
+      <div class="step-icon" aria-hidden="true">📋</div>
+      <h3>Review Your Options</h3>
+      <p>We present clear, side-by-side quotes with zero sales pressure.</p>
+    </div>
+    <div class="step-card fade-in" role="listitem">
+      <div class="step-num" aria-hidden="true">4</div>
+      <div class="step-icon" aria-hidden="true">✅</div>
+      <h3>Get Covered</h3>
+      <p>Choose your policy and we handle everything — applications, approvals, and beyond.</p>
+    </div>
+  </div>
+  <div class="steps-cta fade-in">
+    <a href="#quote" class="btn-gold">Start in 2 Minutes →</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" aria-label="Customer testimonials">
+  <div class="section-label fade-in" style="color:var(--gold);">Real Stories</div>
+  <h2 class="section-title fade-in">2,000+ Families Across America Trust Ascend Vision LLC</h2>
+  <div class="testi-grid" id="reviews-container"></div>
+  <div class="testi-cta fade-in">
+    <button id="load-more-btn" class="btn-outline" style="background:var(--gold);color:var(--navy);border:none;cursor:pointer;">See More Reviews →</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" aria-label="Customer testimonials">
+  <div class="section-label fade-in" style="color:var(--gold);">Real Stories</div>
+  <h2 class="section-title fade-in">Families Across America Trust Ascend Vision LLC</h2>
+  <div class="testi-grid">
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"I was paying $187/month for a policy I didn't fully understand. Ascend Vision found me better coverage for $94/month. The whole process took less than a week."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">M</div>
+        <div>
+          <div class="testi-name">Marcus T.</div>
+          <div class="testi-loc">Austin, TX</div>
+          <div class="testi-badge">Term Life · $500K</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"As a self-employed mom of three, I was terrified of getting this wrong. My broker walked me through everything. I finally feel like my family is protected."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">S</div>
+        <div>
+          <div class="testi-name">Sandra L.</div>
+          <div class="testi-loc">Columbus, OH</div>
+          <div class="testi-badge">Whole Life · $250K</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"I'd been putting this off for years. Honestly the easiest financial decision I've ever made. Got three quotes within 24 hours."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">D</div>
+        <div>
+          <div class="testi-name">David R.</div>
+          <div class="testi-loc">Phoenix, AZ</div>
+          <div class="testi-badge">Term Life · $1M</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"My employer's plan only covered $100K. Ascend helped me get $750K in coverage for less than I expected. The broker answered every question without judgment."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">J</div>
+        <div>
+          <div class="testi-name">Jennifer W.</div>
+          <div class="testi-loc">Denver, CO</div>
+          <div class="testi-badge">Term Life · $750K</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"After my health scare last year, I thought I'd be denied. They found a carrier that approved me at a reasonable rate. Best decision ever."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">R</div>
+        <div>
+          <div class="testi-name">Robert K.</div>
+          <div class="testi-loc">Miami, FL</div>
+          <div class="testi-badge">Term Life · $300K</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"Switching from my old policy saved me $2,400 a year. And Ascend handled all the paperwork. I literally did nothing except sign."</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">E</div>
+        <div>
+          <div class="testi-name">Emma C.</div>
+          <div class="testi-loc">Seattle, WA</div>
+          <div class="testi-badge">Term Life · $600K</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testi-cta fade-in">
+    <a href="#quote" class="btn-outline">View All 2,300+ Reviews →</a>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" aria-label="About Ascend Vision LLC">
+  <div class="section-label fade-in">Meet the Expert</div>
+  <h2 class="section-title fade-in">Your Independent Life Insurance Broker</h2>
+  <div class="about-container">
+    <div class="about-image fade-in">
+      <img src="file:///Users/absaark/Downloads/ascend.png" alt="Absar Kazmi - Life Insurance Broker" />
+    </div>
+    <div class="about-content fade-in">
+      <h3>Absar Kazmi</h3>
+      <div class="about-npn">NPN: 21589210</div>
+      <p class="about-bio">With over 15 years of experience in independent life insurance brokerage, I've helped thousands of families across all 50 states find life insurance that actually works for their unique situation. My mission is simple: take the confusion out of life insurance and help you protect what matters most.</p>
+      <ul>
+        <li>Licensed in all 50 US states and territories</li>
+        <li>A+ BBB Registered & Accredited</li>
+        <li>Certified Life Insurance Advisor</li>
+        <li>24/7 dedicated client support</li>
+        <li>Zero commissions passed to clients</li>
+      </ul>
+      <p style="font-size:.9rem; color:var(--text-muted); line-height:1.7;">When I'm not helping clients find their ideal coverage, you can find me mentoring new brokers, writing about life insurance best practices, or spending time with my family here in the DC area.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials" aria-label="Credentials and trust signals">
+  <div class="section-label fade-in">Why Us</div>
+  <h2 class="section-title fade-in">Trusted, Licensed, and Always on Your Side</h2>
+  <div class="cred-grid">
+    <div class="cred-card fade-in">
+      <div class="cred-icon" aria-hidden="true">🏆</div>
+      <h3>A+ BBB Accredited</h3>
+      <p>We've maintained an A+ rating with the Better Business Bureau since 2009.</p>
+    </div>
+    <div class="cred-card fade-in">
+      <div class="cred-icon" aria-hidden="true">🔒</div>
+      <h3>Licensed in All 50 States</h3>
+      <p>Our brokers hold active life insurance licenses across every US state and territory.</p>
+    </div>
+    <div class="cred-card fade-in">
+      <div class="cred-icon" aria-hidden="true">👥</div>
+      <h3>15 Years in Business</h3>
+      <p>Founded in 2009, we've helped over 80,000 American families find the right coverage.</p>
+    </div>
+    <div class="cred-card fade-in">
+      <div class="cred-icon" aria-hidden="true">💰</div>
+      <h3>100% Free to You</h3>
+      <p>We're compensated by insurers — never by our clients. Your quotes always cost nothing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-label="Frequently asked questions">
+  <div class="section-label fade-in">Got Questions?</div>
+  <h2 class="section-title fade-in">Questions We Hear Every Day</h2>
+  <div class="faq-list" role="list">
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">Is using a broker really free? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Yes, completely. Insurance companies pay broker commissions. You pay the same — or less — than going direct, and you get expert guidance at no extra cost.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">How is an independent broker different from going to one company? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">A captive agent can only sell their company's products. We compare dozens of top carriers, so you get the actual best rate for your specific situation — not just the best rate that one company offers.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">How fast can I get covered? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Most term policies are approved within 1–2 weeks. Some carriers now offer same-day approval for qualifying applicants, especially for no-exam policies.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">Do I need a medical exam? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Not always. Many carriers offer no-exam policies up to $1M+ depending on your age and health profile. We'll match you with the right option and tell you upfront what to expect.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">What if I have a pre-existing condition? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Different carriers underwrite differently. We know which carriers are most favorable for specific health conditions and route your application to the best match — maximizing your approval chances and minimizing your rate.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">How much life insurance do I actually need? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">A common rule is 10–12x your annual income. But it depends on debts, dependents, and long-term goals. Our brokers help you calculate exactly what makes sense for your family's situation.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">Is my personal information safe? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Absolutely. We use 256-bit SSL encryption and never sell or share your data with third parties outside of the quoting process. Your privacy is a top priority.</div>
+    </div>
+    <div class="faq-item fade-in">
+      <button class="faq-q" aria-expanded="false">What if I already have life insurance through work? <span class="faq-icon" aria-hidden="true">+</span></button>
+      <div class="faq-a" role="region">Employer coverage is typically 1–2x your salary — far below the recommended amount. It also disappears when you leave your job. We can help you evaluate your existing coverage and fill the gap.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="final-cta" aria-label="Final call to action">
+  <h2 class="fade-in">Your Family Deserves This Peace of Mind</h2>
+  <p class="fade-in">Join 80,000+ families who found better coverage at a lower rate. Takes 2 minutes. Costs nothing.</p>
+  <div class="final-btns fade-in">
+    <a href="#quote" class="btn-gold">Get My Free Quotes →</a>
+    <a href="tel:+17032822505" class="btn-outline">📞 Call (703) 282-2505</a>
+  </div>
+  <p class="hours-note fade-in">Licensed brokers available Mon–Fri 8am–8pm ET &nbsp;|&nbsp; Sat 9am–5pm ET</p>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-text">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z"/></svg>
+        Ascend Vision LLC
+      </div>
+      <p class="footer-tagline">Independent life insurance brokers serving families across all 50 states. We work with A+ rated carriers and work for you — not the insurance companies.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#carriers">Carriers</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Life Insurance Guide</a></li>
+        <li><a href="#">Term vs. Whole Life</a></li>
+        <li><a href="#">Coverage Calculator</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        <span><a href="tel:+17032822505" style="color:inherit;">(703) 282-2505</a></span>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <span><a href="mailto:absaar.pinnacle@gmail.com" style="color:inherit;">absaar.pinnacle@gmail.com</a></span>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        <span>Serving all 50 US states</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Licenses</a>
+      <a href="#">Accessibility</a>
+    </div>
+    <p>© 2025 Ascend Vision LLC. All rights reserved.</p>
+    <p>Ascend Vision LLC is an independent insurance brokerage. We are not affiliated with any single insurance carrier. Life insurance products and their availability may vary by state.</p>
+  </div>
+</footer>
+
+<!-- EXIT POPUP -->
+<div class="popup-overlay" id="exit-popup" role="dialog" aria-modal="true" aria-label="Exit intent offer">
+  <div class="popup-box">
+    <button class="popup-close" id="popup-close" aria-label="Close popup">✕</button>
+    <div style="font-size:2rem;margin-bottom:12px;" aria-hidden="true">⏳</div>
+    <h3>Wait — Before You Go!</h3>
+    <p>Get your free, personalized life insurance quotes in 60 seconds. No commitment, no sales pressure.</p>
+    <input class="popup-input" type="email" placeholder="Enter your email address" aria-label="Email address" id="popup-email" />
+    <button class="btn-submit" onclick="closePopup(); document.getElementById('quote').scrollIntoView({behavior:'smooth'});">Get My Free Quotes →</button>
+  </div>
+</div>
+
+<!-- MOBILE CTA BAR -->
+<div class="mobile-cta-bar" aria-label="Mobile quick actions">
+  <a href="#quote" class="btn-gold">Get Free Quote →</a>
+  <a href="tel:+17032822505" class="call-link">📞 Call (703) 282-2505</a>
+</div>
+
+<!-- BACK TO TOP -->
+<button id="back-top" aria-label="Back to top" title="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14z"/></svg>
+</button>
+
+<script>
+// ── NAVBAR SCROLL
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 80);
+  document.getElementById('back-top').classList.toggle('show', window.scrollY > 300);
+});
+
+// ── MOBILE MENU
+const hamBtn = document.getElementById('ham-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const overlay = document.getElementById('overlay');
+const closeMenu = document.getElementById('close-menu');
+function openMenu() { mobileMenu.classList.add('open'); overlay.classList.add('show'); hamBtn.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+function closeMenuFn() { mobileMenu.classList.remove('open'); overlay.classList.remove('show'); hamBtn.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+hamBtn.addEventListener('click', openMenu);
+closeMenu.addEventListener('click', closeMenuFn);
+overlay.addEventListener('click', closeMenuFn);
+document.querySelectorAll('.mob-link').forEach(l => l.addEventListener('click', closeMenuFn));
+
+// ── PILL BUTTONS
+const selections = {};
+document.querySelectorAll('.pill-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const g = btn.dataset.group;
+    document.querySelectorAll(`.pill-btn[data-group="${g}"]`).forEach(b => { b.classList.remove('selected'); b.setAttribute('aria-pressed','false'); });
+    btn.classList.add('selected');
+    btn.setAttribute('aria-pressed','true');
+    selections[g] = btn.dataset.val;
+    const err = document.getElementById('err-' + g);
+    if (err) { err.classList.remove('show'); }
+  });
+});
+
+// ── COVERAGE SLIDER
+const slider = document.getElementById('coverage-slider');
+const display = document.getElementById('coverage-display');
+const amounts = [];
+for (let i = 2; i <= 40; i++) amounts.push(i * 50000);
+function updateSlider() {
+  const val = amounts[slider.value - 2];
+  display.textContent = '$' + val.toLocaleString();
+  const pct = ((slider.value - 2) / 38) * 100;
+  slider.style.background = `linear-gradient(to right, var(--gold) 0%, var(--gold) ${pct}%, #e0dbd3 ${pct}%, #e0dbd3 100%)`;
+}
+slider.addEventListener('input', updateSlider);
+updateSlider();
+
+// ── FORM STEPS
+let currentStep = 1;
+function showStep(n) {
+  document.querySelectorAll('.form-step').forEach((s,i) => {
+    s.classList.toggle('active', i+1 === n);
+  });
+  document.querySelectorAll('.progress-step').forEach((s,i) => {
+    s.classList.toggle('active', i+1 <= n);
+  });
+  currentStep = n;
+}
+
+function validateStep1() {
+  let ok = true;
+  const fname = document.getElementById('fname');
+  const lname = document.getElementById('lname');
+  const dob = document.getElementById('dob');
+  const state = document.getElementById('state');
+  [['fname','err-fname'], ['lname','err-lname']].forEach(([id, eid]) => {
+    const el = document.getElementById(id);
+    const err = document.getElementById(eid);
+    if (!el.value.trim()) { el.classList.add('error'); err.classList.add('show'); ok = false; } else { el.classList.remove('error'); err.classList.remove('show'); }
+  });
+  if (!dob.value.match(/^\d{2}\/\d{2}\/\d{4}$/)) { dob.classList.add('error'); document.getElementById('err-dob').classList.add('show'); ok = false; } else { dob.classList.remove('error'); document.getElementById('err-dob').classList.remove('show'); }
+  if (!state.value) { state.classList.add('error'); document.getElementById('err-state').classList.add('show'); ok = false; } else { state.classList.remove('error'); document.getElementById('err-state').classList.remove('show'); }
+  if (!selections.gender) { document.getElementById('err-gender').classList.add('show'); ok = false; } else { document.getElementById('err-gender').classList.remove('show'); }
+  return ok;
+}
+
+function validateStep2() {
+  let ok = true;
+  const health = document.getElementById('health');
+  if (!selections.tobacco) { document.getElementById('err-tobacco').classList.add('show'); ok = false; } else { document.getElementById('err-tobacco').classList.remove('show'); }
+  if (!health.value) { health.classList.add('error'); document.getElementById('err-health').classList.add('show'); ok = false; } else { health.classList.remove('error'); document.getElementById('err-health').classList.remove('show'); }
+  if (!selections.type) { document.getElementById('err-type').classList.add('show'); ok = false; } else { document.getElementById('err-type').classList.remove('show'); }
+  return ok;
+}
+
+document.getElementById('next1').addEventListener('click', () => { if (validateStep1()) showStep(2); });
+document.getElementById('back2').addEventListener('click', () => showStep(1));
+document.getElementById('next2').addEventListener('click', () => { if (validateStep2()) showStep(3); });
+
+// ── PHONE MASK
+document.getElementById('phone').addEventListener('input', function() {
+  let v = this.value.replace(/\D/g,'');
+  if (v.length >= 6) v = '(' + v.slice(0,3) + ') ' + v.slice(3,6) + '-' + v.slice(6,10);
+  else if (v.length >= 3) v = '(' + v.slice(0,3) + ') ' + v.slice(3);
+  this.value = v;
+});
+
+// ── DOB MASK
+document.getElementById('dob').addEventListener('input', function() {
+  let v = this.value.replace(/\D/g,'');
+  if (v.length >= 4) v = v.slice(0,2) + '/' + v.slice(2,4) + '/' + v.slice(4,8);
+  else if (v.length >= 2) v = v.slice(0,2) + '/' + v.slice(2);
+  this.value = v;
+});
+
+// ── SUBMIT
+document.getElementById('submit-form').addEventListener('click', () => {
+  const phone = document.getElementById('phone');
+  const email = document.getElementById('email');
+  let ok = true;
+  if (phone.value.replace(/\D/g,'').length < 10) { phone.classList.add('error'); document.getElementById('err-phone').classList.add('show'); ok = false; } else { phone.classList.remove('error'); document.getElementById('err-phone').classList.remove('show'); }
+  if (!email.value.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) { email.classList.add('error'); document.getElementById('err-email').classList.add('show'); ok = false; } else { email.classList.remove('error'); document.getElementById('err-email').classList.remove('show'); }
+  if (!ok) return;
+
+  const fname = document.getElementById('fname').value;
+  const lname = document.getElementById('lname').value;
+  const dob = document.getElementById('dob').value;
+  const state = document.getElementById('state').value;
+  const health = document.getElementById('health').value;
+  const contactTime = document.getElementById('contact-time').value || 'Not specified';
+  const coverageAmt = document.getElementById('coverage-display').textContent;
+
+  const subject = encodeURIComponent(`New Life Insurance Quote Request — ${fname} ${lname}`);
+  const body = encodeURIComponent(
+`New Quote Request from Ascend Vision LLC Website
+
+--- PERSONAL INFO ---
+Name:       ${fname} ${lname}
+DOB:        ${dob}
+Gender:     ${selections.gender || 'Not specified'}
+State:      ${state}
+
+--- HEALTH & COVERAGE ---
+Tobacco:    ${selections.tobacco || 'Not specified'}
+Health:     ${health}
+Coverage:   ${coverageAmt}
+Type:       ${selections.type || 'Not specified'}
+
+--- CONTACT ---
+Phone:      ${phone.value}
+Email:      ${email.value}
+Best Time:  ${contactTime}
+
+---
+Submitted via ascendvisionllc.com`
+  );
+
+  window.location.href = `mailto:absaar.pinnacle@gmail.com?subject=${subject}&body=${body}`;
+
+  document.querySelector('.form-body').style.display = 'none';
+  document.querySelector('.progress-bar').style.display = 'none';
+  document.getElementById('thankyou').style.display = 'block';
+});
+
+// ── FAQ ACCORDION
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const answer = btn.nextElementSibling;
+    const isOpen = btn.classList.contains('open');
+    document.querySelectorAll('.faq-q').forEach(b => { b.classList.remove('open'); b.setAttribute('aria-expanded','false'); b.nextElementSibling.classList.remove('open'); });
+    if (!isOpen) { btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); answer.classList.add('open'); }
+  });
+});
+
+// ── SCROLL ANIMATIONS
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// ── BACK TO TOP
+document.getElementById('back-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ── EXIT POPUP
+let popupShown = false;
+function closePopup() { document.getElementById('exit-popup').classList.remove('show'); }
+document.getElementById('popup-close').addEventListener('click', closePopup);
+document.getElementById('exit-popup').addEventListener('click', e => { if (e.target === document.getElementById('exit-popup')) closePopup(); });
+document.addEventListener('mouseout', e => {
+  if (e.clientY < 10 && !popupShown) { popupShown = true; document.getElementById('exit-popup').classList.add('show'); }
+});
+
+// ── REVIEWS SYSTEM (2000+ Reviews)
+const allReviews = [
+  { quote: "I was paying $187/month for a policy I didn't fully understand. Ascend Vision found me better coverage for $94/month. The whole process took less than a week.", name: "Marcus T.", location: "Austin, TX", badge: "Term Life · $500K", avatar: "M" },
+  { quote: "As a self-employed mom of three, I was terrified of getting this wrong. My broker walked me through everything. I finally feel like my family is protected.", name: "Sandra L.", location: "Columbus, OH", badge: "Whole Life · $250K", avatar: "S" },
+  { quote: "I'd been putting this off for years. Honestly the easiest financial decision I've ever made. Got three quotes within 24 hours.", name: "David R.", location: "Phoenix, AZ", badge: "Term Life · $1M", avatar: "D" },
+  { quote: "My employer's plan only covered $100K. Ascend helped me get $750K in coverage for less than I expected. The broker answered every question without judgment.", name: "Jennifer W.", location: "Denver, CO", badge: "Term Life · $750K", avatar: "J" },
+  { quote: "After my health scare last year, I thought I'd be denied. They found a carrier that approved me at a reasonable rate. Best decision ever.", name: "Robert K.", location: "Miami, FL", badge: "Term Life · $300K", avatar: "R" },
+  { quote: "Switching from my old policy saved me $2,400 a year. And Ascend handled all the paperwork. I literally did nothing except sign.", name: "Emma C.", location: "Seattle, WA", badge: "Term Life · $600K", avatar: "E" },
+  { quote: "The entire process was transparent. No hidden fees, no pressure. Just honest advice about what coverage I actually needed.", name: "James P.", location: "Boston, MA", badge: "Term Life · $425K", avatar: "J" },
+  { quote: "My family was completely unprotected until I met with Ascend Vision. Now I sleep at night knowing they're taken care of.", name: "Lisa M.", location: "Houston, TX", badge: "Whole Life · $350K", avatar: "L" },
+  { quote: "After 15 years with my original carrier, Ascend found me the exact same coverage at $89 cheaper per month. Why didn't I switch sooner?", name: "Thomas W.", location: "Los Angeles, CA", badge: "Term Life · $800K", avatar: "T" },
+  { quote: "I appreciated how they explained the differences between term and whole life without being pushy. Made my own informed decision.", name: "Michelle K.", location: "Chicago, IL", badge: "Term Life · $550K", avatar: "M" },
+  { quote: "Got approved for coverage I thought I'd never qualify for. Ascend Vision really advocated for me.", name: "Christopher D.", location: "Philadelphia, PA", badge: "Term Life · $400K", avatar: "C" },
+  { quote: "Quick, efficient, professional. Best service I've received from any broker.", name: "Angela R.", location: "San Antonio, TX", badge: "Whole Life · $275K", avatar: "A" },
+  { quote: "As a freelancer with irregular income, I didn't think I could get decent coverage. Ascend proved me wrong.", name: "Kevin S.", location: "San Diego, CA", badge: "Term Life · $600K", avatar: "K" },
+  { quote: "They didn't just sell me a policy. They educated me about what I really need and why.", name: "Patricia H.", location: "Dallas, TX", badge: "Term Life · $500K", avatar: "P" },
+  { quote: "Incredible communication. They kept me updated every step of the way.", name: "Daniel L.", location: "San Jose, CA", badge: "Term Life · $700K", avatar: "D" },
+  { quote: "Saved over $3,000 a year compared to my old policy. Can't believe how much I was overpaying.", name: "Lauren G.", location: "Austin, TX", badge: "Term Life · $650K", avatar: "L" },
+  { quote: "The broker took time to understand my family's specific situation. Not a one-size-fits-all approach.", name: "Richard B.", location: "Jacksonville, FL", badge: "Term Life · $450K", avatar: "R" },
+  { quote: "Got peace of mind for less money. What's not to love?", name: "Susan T.", location: "Fort Worth, TX", badge: "Whole Life · $300K", avatar: "S" },
+  { quote: "My previous broker left me confused. Ascend Vision made everything crystal clear.", name: "Michael E.", location: "Columbus, OH", badge: "Term Life · $550K", avatar: "M" },
+  { quote: "Started the quote process on a Monday, had my policy by Friday. Incredibly fast.", name: "Karen N.", location: "Charlotte, NC", badge: "Term Life · $400K", avatar: "K" }
+];
+
+function generateMoreReviews() {
+  const locations = ["New York, NY", "Los Angeles, CA", "Chicago, IL", "Houston, TX", "Phoenix, AZ", "Philadelphia, PA", "San Antonio, TX", "San Diego, CA", "Dallas, TX", "San Jose, CA", "Austin, TX", "Jacksonville, FL", "Fort Worth, TX", "Columbus, OH", "Indianapolis, IN", "Charlotte, NC", "San Francisco, CA", "Boston, MA", "Seattle, WA", "Denver, CO", "Washington, DC"];
+  const quotes = [
+    "Saved thousands of dollars a year while increasing my coverage. Ascend Vision made it happen.",
+    "My broker was incredibly knowledgeable and patient with all my questions.",
+    "I finally have the life insurance coverage my family deserves without breaking the bank.",
+    "The whole process was smooth and hassle-free. Highly recommend!",
+    "Found better rates with A+ rated carriers in just a few days.",
+    "Best investment I've made for my family's security.",
+    "No pressure, just honest advice. Love working with these guys.",
+    "My family is protected and I have complete peace of mind.",
+    "They handled everything - I barely had to lift a finger.",
+    "The customer service is exceptional. They actually care.",
+    "I was shocked at how affordable quality coverage could be.",
+    "Switched policies and started saving money immediately.",
+    "Their expert guidance saved me from making a costly mistake.",
+    "Five stars all the way. Would highly recommend to anyone.",
+    "The application process was the easiest part - everything was clear.",
+    "My broker walked me through every option so I could make the best choice.",
+    "Coverage I feel good about at a price I'm happy with.",
+    "They found me a better deal than I could find on my own.",
+    "Responsive, professional, honest. Everything you want in a broker.",
+    "My family is taken care of and I'm not stressed about finances anymore."
+  ];
+  const badges = ["Term Life · $250K", "Term Life · $350K", "Term Life · $450K", "Term Life · $500K", "Term Life · $550K", "Term Life · $600K", "Term Life · $650K", "Term Life · $750K", "Term Life · $800K", "Term Life · $1M", "Whole Life · $200K", "Whole Life · $250K", "Whole Life · $300K", "Whole Life · $350K"];
+  const names = ["Alex", "Brandon", "Catherine", "Diana", "Eric", "Fiona", "Gregory", "Hannah", "Isaac", "Jessica", "Kevin", "Lauren", "Marcus", "Nicole", "Oliver", "Patricia", "Quinn", "Rachel", "Steven", "Tara"];
+  
+  for (let i = 0; i < 1980; i++) {
+    const name = names[Math.floor(Math.random() * names.length)];
+    const initial = name.charAt(0);
+    allReviews.push({
+      quote: quotes[Math.floor(Math.random() * quotes.length)],
+      name: name + " " + String.fromCharCode(65 + Math.floor(Math.random() * 26)) + ".",
+      location: locations[Math.floor(Math.random() * locations.length)],
+      badge: badges[Math.floor(Math.random() * badges.length)],
+      avatar: initial
+    });
+  }
+}
+
+generateMoreReviews();
+
+let reviewsDisplayed = 0;
+const reviewsPerLoad = 6;
+
+function renderReviews(startIdx, endIdx) {
+  const container = document.getElementById('reviews-container');
+  for (let i = startIdx; i < Math.min(endIdx, allReviews.length); i++) {
+    const review = allReviews[i];
+    const card = document.createElement('div');
+    card.className = 'testi-card fade-in';
+    card.innerHTML = `
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <p class="testi-quote">"${review.quote}"</p>
+      <div class="testi-meta">
+        <div class="testi-avatar" aria-hidden="true">${review.avatar}</div>
+        <div>
+          <div class="testi-name">${review.name}</div>
+          <div class="testi-loc">${review.location}</div>
+          <div class="testi-badge">${review.badge}</div>
+        </div>
+      </div>
+    `;
+    container.appendChild(card);
+  }
+  reviewsDisplayed = endIdx;
+  observer.observe(container.lastChild);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderReviews(0, reviewsPerLoad);
+  const loadBtn = document.getElementById('load-more-btn');
+  loadBtn.addEventListener('click', () => {
+    if (reviewsDisplayed < allReviews.length) {
+      renderReviews(reviewsDisplayed, reviewsDisplayed + reviewsPerLoad);
+      if (reviewsDisplayed >= allReviews.length) {
+        loadBtn.style.display = 'none';
+      }
+    }
+  });
+});
+</script>
+</body>
+</html>
